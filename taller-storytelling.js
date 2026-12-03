@@ -1,6 +1,6 @@
 /* Taller Storytelling y creatividad con IA — datos e interacción.
    Para conectar el juego: pega aquí su link y el QR se dibuja solo. */
-var JUEGO_URL = '';
+var JUEGO_URL = 'https://taller-ignia-marketing.vercel.app/?sala=IGNIA';
 
 (function () {
   var A = 'assets/taller/';
@@ -142,7 +142,7 @@ var JUEGO_URL = '';
       desc: 'Un campesino boyacense de 58 años, bajito y fornido. Piel cobriza con las mejillas quemadas por el viento, ojos pequeños, bigote gris y una sonrisa cálida de verdad. Ruana gruesa de lana cruda, sombrero de cuero negro, pantalón negro y botas de caucho con barro. Feliz, de pocas palabras. Hoja de personaje: cuerpo entero y primer plano, fondo gris.',
       gen: ['p1'],
       intentos: [['x1', 'Todo de negro'], ['x2n', 'Otra cara, ruana café']],
-      ropa: ['r1', 'r2', 'p1'],
+      ropa: ['r1', 'r2', 'p1'],  /* r2: foto real de la ruana que Gabriel usó de referencia */
       clips: ['La ilusión', 'El papel arriba', 'Crédito aprobado', 'La sonrisa', 'La planta real'],
       prota: [['p1', 'Don Eliécer · el lechero']],
       lugares: [['l1', 'El potrero vacío', 'Mismo lugar'], ['l2', 'El potrero con la planta', 'para que calcen']],
